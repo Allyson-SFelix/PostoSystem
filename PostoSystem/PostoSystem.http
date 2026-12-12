@@ -1,0 +1,6 @@
+@PostoSystem_HostAddress = http://localhost:5151
+
+GET {{PostoSystem_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
